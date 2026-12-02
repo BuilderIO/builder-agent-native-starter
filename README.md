@@ -14,7 +14,7 @@ pnpm dev
 ```
 
 `.env.example` sets `AUTH_DISABLED=true` as a commented-out option; uncomment it
-to skip sign-in while developing.
+to skip sign-in on your own machine, never on a hosted preview or deploy.
 
 ## Project layout
 

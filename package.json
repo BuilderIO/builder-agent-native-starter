@@ -18,13 +18,13 @@
     "agent-native:doctor": "agent-native doctor"
   },
   "dependencies": {
-    "@agent-native/agentkit": "0.231.0",
-    "@agent-native/core": "0.231.0",
-    "@agent-native/otel": "0.1.42",
-    "@agent-native/toolkit": "0.231.0",
+    "@agent-native/agentkit": "0.237.1",
+    "@agent-native/core": "0.237.1",
+    "@agent-native/otel": "0.1.50",
+    "@agent-native/toolkit": "0.237.1",
     "@ai-sdk/anthropic": "^3.0.71",
     "@ai-sdk/cohere": "^3.0.39",
-    "@ai-sdk/google": "^3.0.64",
+    "@ai-sdk/google": "^3.0.152",
     "@ai-sdk/groq": "^3.0.35",
     "@ai-sdk/mistral": "^3.0.40",
     "@ai-sdk/openai": "^3.0.53",
@@ -105,7 +105,7 @@
     "tsx": "^4.20.3",
     "typescript-7": "npm:typescript@^7.0.2",
     "vaul": "^1.1.2",
-    "vitest": "^4.1.5",
+    "vitest": "^5.1.2",
     "drizzle-kit": "0.31.9"
   },
   "engines": {
@@ -116,9 +116,9 @@
     "scaffold": {
       "template": "builder-code-starter",
       "frameworkSkills": "default",
-      "templateRef": "@agent-native/core@0.231.0",
+      "templateRef": "@agent-native/core@0.237.1",
       "templateSource": "bundled",
-      "coreVersion": "0.231.0",
+      "coreVersion": "0.237.1",
       "shape": "standalone"
     }
   }

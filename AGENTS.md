@@ -40,3 +40,7 @@ Use `adding-a-feature` for functional parity and `frontend-design` for a user-fa
 Before building common workspace or agent UI, read `agent-native-toolkit`; for supported customization, read `customizing-agent-native`.
 
 - Guarded verification: run `pnpm agent-native:doctor`; fix findings before done.
+
+## App quality
+
+Apply the five stages in `app-quality-bar` before presenting changed workflows as ready. Keep the design decisions in `DESIGN.md` and routing and actions in `app.manifest.ts`. Use the 12-row blind visual review and 60-second Playwright walkthrough against the running app.
