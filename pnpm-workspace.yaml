@@ -7,6 +7,7 @@ minimumReleaseAgeExclude:
   - "@agent-native/recap-cli"
   - "@agent-native/toolkit"
   - "@agent-native/agentkit"
+  - "@agent-native/actions"
   - "@modelcontextprotocol/server"
   - "@modelcontextprotocol/node"
   - "@modelcontextprotocol/core"
