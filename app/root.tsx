@@ -13,10 +13,12 @@ import type { LinksFunction } from "react-router";
 import { Layout as AppLayout } from "@/components/layout/Layout";
 import { AppToolkitProvider } from "@/components/ui/toolkit-provider";
 import { useNavigationState } from "@/hooks/use-navigation-state";
+import { i18nCatalog } from "@/i18n";
 import { APP_NAME, APP_TITLE } from "@/lib/app-config";
 import { TAB_ID } from "@/lib/tab-id";
 
 import stylesheet from "./global.css?url";
+import tokensStylesheet from "./tokens/tokens.css?url";
 
 configureTracking({
   getDefaultProps: (_name, properties) => ({
@@ -27,6 +29,7 @@ configureTracking({
 
 export const links: LinksFunction = () => [
   { rel: "stylesheet", href: stylesheet },
+  { rel: "stylesheet", href: tokensStylesheet },
 ];
 
 const THEME_INIT_SCRIPT = getThemeInitScript();
@@ -80,7 +83,7 @@ export default function Root() {
   const [queryClient] = useState(() => createAgentNativeQueryClient());
   return (
     <AppToolkitProvider>
-      <AppProviders queryClient={queryClient}>
+      <AppProviders queryClient={queryClient} i18n={{ catalog: i18nCatalog }}>
         <DbSyncSetup />
         <AppLayout>
           <Outlet />
