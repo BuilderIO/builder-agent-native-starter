@@ -18,10 +18,10 @@
     "agent-native:doctor": "agent-native doctor"
   },
   "dependencies": {
-    "@agent-native/agentkit": "0.237.2",
-    "@agent-native/core": "0.237.2",
-    "@agent-native/otel": "0.1.51",
-    "@agent-native/toolkit": "0.237.2",
+    "@agent-native/agentkit": "0.240.2",
+    "@agent-native/core": "0.240.2",
+    "@agent-native/otel": "0.1.56",
+    "@agent-native/toolkit": "0.240.2",
     "@ai-sdk/anthropic": "^3.0.71",
     "@ai-sdk/cohere": "^3.0.39",
     "@ai-sdk/google": "^3.0.152",
@@ -43,7 +43,7 @@
     "react-dom": "^19.2.7",
     "react-router": "8.1.0",
     "use-sync-external-store": "^1.6.0",
-    "zod": "^4.4.3",
+    "zod": "^4.6.7",
     "zustand": "^5.0.15",
     "@neondatabase/serverless": "^1.0.2",
     "dotenv": "^17.2.1",
@@ -116,9 +116,9 @@
     "scaffold": {
       "template": "builder-code-starter",
       "frameworkSkills": "default",
-      "templateRef": "@agent-native/core@0.237.2",
+      "templateRef": "@agent-native/core@0.240.2",
       "templateSource": "bundled",
-      "coreVersion": "0.237.2",
+      "coreVersion": "0.240.2",
       "shape": "standalone"
     }
   }

@@ -21,6 +21,7 @@ allowBuilds:
   esbuild: true
 
 overrides:
+  "@react-router/fs-routes>minimatch": "10.2.6"
   nf3: "0.3.17"
   "@assistant-ui/tap": "^0.5.14"
   "@assistant-ui/store": ">=0.2.9 <0.2.14"

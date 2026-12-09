@@ -63,6 +63,16 @@ composition, type contrast, and shape language are yours to define. Prefer
 semantic color tokens over raw palette colors, and avoid generic gradients,
 glass effects, decorative blobs, and hero sections without a product purpose.
 
+In this starter the Base UI parts win over the shadcn adapter: build every
+screen from `@/components/ui/base-ui` (Button, Input, Select, Dialog, Menu,
+Tabs, Card, Text, Heading, and the rest of that file), and use the shadcn
+adapter only for a control with no part. Choose a part's `variant`, `color` and
+`size` props instead of hand-written classes. Set the brand color, type,
+spacing, radius and shadow by adding the toolkit's token (`--brand-9`,
+`--font-family-sans`, `--space-3`, `--theme-radius`, `--shadow-2`) to
+`app/tokens/tokens.css`, and reference tokens (`var(--space-3)`) rather than
+raw hex or pixel values, so the Design properties panel can find them by name.
+
 Use the app's local UI adapter for standard controls. In an Agent-Native app,
 check the configured design system and toolkit provider before changing how
 shared controls look. Read `shadcn-ui` when implementing or composing a
@@ -71,8 +81,11 @@ standard control; keep product-specific layout and visual decisions here.
 Hold every new or customized surface to the host app's native UX bar: reuse its
 sheets, menus, composers, focus states, and motion rather than raw styled
 elements or hardcoded colors; ship zero duplicate or unwired controls; blend
-adjacent surface edges seamlessly; and respect native scroll/swipe gesture
-ownership. Use imagery only when it clarifies the subject, never as filler.
+adjacent surface edges seamlessly; give swipe, drag, and hover-menu boundaries
+forgiving coyote time; keep next-click affordances legible (clear information
+scent); degrade gracefully on offline or error states instead of breaking or
+faking success; and respect native scroll/swipe gesture ownership. Use imagery
+only when it clarifies the subject, never as filler.
 
 ## Coordinate the UI with the agent
 
