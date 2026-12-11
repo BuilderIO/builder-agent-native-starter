@@ -17,17 +17,17 @@ importers:
   .:
     dependencies:
       '@agent-native/agentkit':
-        specifier: 0.240.2
-        version: 0.240.2
+        specifier: 0.241.1
+        version: 0.241.1
       '@agent-native/core':
-        specifier: 0.240.2
-        version: 0.240.2(1b0893a547dc39744e58c8081a226111)
+        specifier: 0.241.1
+        version: 0.241.1(1b0893a547dc39744e58c8081a226111)
       '@agent-native/otel':
-        specifier: 0.1.56
-        version: 0.1.56(@agent-native/core@0.240.2(1b0893a547dc39744e58c8081a226111))
+        specifier: 0.1.58
+        version: 0.1.58(@agent-native/core@0.241.1(1b0893a547dc39744e58c8081a226111))
       '@agent-native/toolkit':
-        specifier: 0.240.2
-        version: 0.240.2(ba2fc9273b16a9f6af8a4da227d6b0bc)
+        specifier: 0.241.1
+        version: 0.241.1(ee9dd37c3e1e9fa5a874697cfed9e081)
       '@ai-sdk/anthropic':
         specifier: ^3.0.71
         version: 3.0.114(zod@4.6.7)
@@ -284,8 +284,8 @@ packages:
   '@ag-ui/core@0.0.59':
     resolution: {integrity: sha512-hDgy4ipTqXieT8YG8Mr917Y+FD/f11VK1GefZ5CwTDCuNqS/oTwjJ5l/DZkicThgS8hQW/Y7wPylPBMBJ8BkUg==}
 
-  '@agent-native/actions@0.1.9':
-    resolution: {integrity: sha512-/PKl7to7ZAmtq9rivZZeSvPHTFpE9nlTYwzT3R6RopAoAXj1HuUUDmG9Mqz2GPKITJJm1Tl728ElncWadhUavg==}
+  '@agent-native/actions@0.1.11':
+    resolution: {integrity: sha512-k6YZYlfvTpPTv1QrGdody0sn+1O5EAGRo4wdjzFO0mtm4fbgDfeu3lpp33RrKjWBTllzVaYcmQc3oGCm5cF3kg==}
     hasBin: true
     peerDependencies:
       '@tanstack/react-query': '>=5'
@@ -314,11 +314,11 @@ packages:
       zod:
         optional: true
 
-  '@agent-native/agentkit@0.240.2':
-    resolution: {integrity: sha512-+BJ63TrYNZKfuzo3MQNekxh9JqY3WkPZNgKeOdZtNZUxDlKME9jVlsnKDMjmhZSs2melnQ8IrpieyBMsDj2EUQ==}
+  '@agent-native/agentkit@0.241.1':
+    resolution: {integrity: sha512-6lY5XPgS6JXri6qWcu9udnf016LYl49XG4Um9vkZXD4Hl+PqvbSJNNZgusd1D3YTq0qZg5Q+YlvCBiOwN2Xbww==}
 
-  '@agent-native/core@0.240.2':
-    resolution: {integrity: sha512-9tfNNov87fMz0mL9h882AWMq4nQJxcOVPG7Rw2rto5e7vNv/G4V6Bp9fmIncED5EKz7hdyhowJk5GjhJ92si9w==}
+  '@agent-native/core@0.241.1':
+    resolution: {integrity: sha512-uu49pjSd//2ocp8u0LRIjP2W8yu2vV8uHarIs/HgOCxJe1uNgItUbCG/1JSIEiirrzksIOIzU/P0xjfvpOEnNg==}
     engines: {node: '>=22.22.0'}
     hasBin: true
     peerDependencies:
@@ -452,16 +452,16 @@ packages:
       xlsx:
         optional: true
 
-  '@agent-native/design-system@0.240.2':
-    resolution: {integrity: sha512-fnzXt/jx/cRAVpNmoXShwqbC1UfahyYD7bLG0S2anRoG9LtgB6/h/60HnFuiHnev0CPTy+K6o1nuD342IVfBlw==}
+  '@agent-native/design-system@0.241.1':
+    resolution: {integrity: sha512-SIiRjJGDTZxOn7FmDRKyEIygRRG1++2Ajz5gmPPolgzSrOPbfec7+/2qDegbnoDEoAPAuAfR+xd4lpEyq129Ww==}
 
-  '@agent-native/otel@0.1.56':
-    resolution: {integrity: sha512-Jb93HQJ2PwfiR3kRPbTFnDhOJw9Gc3ccqVMDV1e02kq3TuSnQNO19H8babR3b1gwu8pegz4DMvjiKqjFKyonhA==}
+  '@agent-native/otel@0.1.58':
+    resolution: {integrity: sha512-YIVkZRPf7eGJc/L7wVcag3aM3rRpoD5uRMxG+v2Mzzi382gbgRri4UKU6XJqY5ELQHBEGRGJHRuSaEXprZx3GQ==}
     peerDependencies:
-      '@agent-native/core': '>=0.240.2-0'
+      '@agent-native/core': '>=0.241.1-0'
 
-  '@agent-native/recap-cli@0.5.120':
-    resolution: {integrity: sha512-ZS9DUdCLuDLEz676J73cWvxCRjyzi8Mqbk7qE935it+0pA8mXwd6AH5teO4UxfQ1SBXrcaFcBocmmLuKspWZUQ==}
+  '@agent-native/recap-cli@0.5.122':
+    resolution: {integrity: sha512-yNw2t9MD2ixus+2B00OIvU8TNu+A4TrRaD3O67B0pAmgqCfcpcr6baVH/gMrQuUBG5H/YE9DHp7VOIQnUXcqgA==}
     engines: {node: '>=22.22.0'}
     hasBin: true
     peerDependencies:
@@ -470,10 +470,10 @@ packages:
       playwright:
         optional: true
 
-  '@agent-native/toolkit@0.240.2':
-    resolution: {integrity: sha512-FwQIVjBliwaoVliOfwcjaBsgr/yS1E4HdbcyHNmFM6oOEw/lavnMyEackrYZ4PYSXjR8RxlAFguXioZSGbAcxQ==}
+  '@agent-native/toolkit@0.241.1':
+    resolution: {integrity: sha512-D3aGtz8hhB3N9vZfqSCd6TnWeV9sUWqlHlxzIDZIb1lPHPdxSybhHITlzH9QL+hcXfTxfviJ4CiwV2+ReyWVCQ==}
     peerDependencies:
-      '@agent-native/core': '>=0.240.2-0'
+      '@agent-native/core': '>=0.241.1-0'
       '@excalidraw/excalidraw': '>=0.18'
       '@excalidraw/mermaid-to-excalidraw': '>=2'
       '@tanstack/react-query': ^5.99.2
@@ -2445,6 +2445,11 @@ packages:
       '@types/react-dom':
         optional: true
 
+  '@radix-ui/react-icons@1.3.2':
+    resolution: {integrity: sha512-fyQIhGDhzfc9pK2kH6Pl9c4BDJGfMkPqkyIgYDthyNYoNg3wVhoJMMh19WS4Up/1KMPFVpNsT2q3WmXn2N1m6g==}
+    peerDependencies:
+      react: ^16.x || ^17.x || ^18.x || ^19.0.0 || ^19.0.0-rc
+
   '@radix-ui/react-id@1.1.2':
     resolution: {integrity: sha512-orBC88futVpqCmhX1p4cvquNHsELQ+w+vBJnuj3ftETI5bJb0bZn3Tqu3SWN2IOcPycTnMGnhwoermvISt72sA==}
     peerDependencies:
@@ -3723,6 +3728,9 @@ packages:
   '@types/jsonwebtoken@9.0.6':
     resolution: {integrity: sha512-/5hndP5dCjloafCXns6SZyESp3Ldq7YjH3zwzwczYnjxIT0Fqzk5ROSYVGfFyczIue7IUEj8hkvLbPoLQ18vQw==}
 
+  '@types/katex@0.16.8':
+    resolution: {integrity: sha512-trgaNyfU+Xh2Tc+ABIb44a5AYUpicB3uwirOioeOkNPPbmgRNtcWyDeeFRzjPZENO9Vq8gvVqfhaaXWLlevVwg==}
+
   '@types/linkify-it@3.0.5':
     resolution: {integrity: sha512-yg6E+u0/+Zjva+buc3EIb+29XEg4wltq7cSmd4Uc2EE/1nUVmxyzpX6gUXD0V8jIrG0r7YeOGVIbYRkxeooCtw==}
 
@@ -4362,6 +4370,10 @@ packages:
 
   comma-separated-tokens@2.0.3:
     resolution: {integrity: sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg==}
+
+  commander@8.3.0:
+    resolution: {integrity: sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww==}
+    engines: {node: '>= 12'}
 
   confbox@0.2.4:
     resolution: {integrity: sha512-ysOGlgTFbN2/Y6Cg3Iye8YKulHw+R2fNXHrgSmXISQdMnomY6eNDprVdW9R5xBguEqI954+S6709UyiO7B+6OQ==}
@@ -5285,6 +5297,10 @@ packages:
   jws@4.0.1:
     resolution: {integrity: sha512-EKI/M/yqPncGUUh44xz0PxSidXFr/+r0pA70+gIYhjv+et7yxM+s29Y+VGDkovRofQem0fs7Uvf4+YmAdyRduA==}
 
+  katex@0.16.47:
+    resolution: {integrity: sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg==}
+    hasBin: true
+
   kysely@0.29.3:
     resolution: {integrity: sha512-VHtBdW6XB/pgoTSqraM3UAa2rYoYdNXqnNPpX+8XXP+cwYbVEFuAp3HyPt1vpNfU9l7Y2kpUrA9QDPsy8uUqOQ==}
     engines: {node: '>=22.0.0'}
@@ -5562,6 +5578,9 @@ packages:
   mdast-util-gfm@3.1.0:
     resolution: {integrity: sha512-0ulfdQOM3ysHhCJ1p06l0b0VKlhU0wuQs3thxZQagjcjPrlFRqY215uZGHHJan9GEAXd9MbfPjFJz+qMkVR6zQ==}
 
+  mdast-util-math@3.0.0:
+    resolution: {integrity: sha512-Tl9GBNeG/AhJnQM221bJR2HPvLOSnLE/T9cJI9tlc6zwQk2nPk/4f0cHkOdEixQPC/j8UtKDdITswvLAy1OZ1w==}
+
   mdast-util-mdx-expression@2.0.1:
     resolution: {integrity: sha512-J6f+9hUp+ldTZqKRSg7Vw5V6MqjATc+3E4gf3CFNcuZNWD8XdyI6zQ8GqH7f8169MM6P7hMBRDVGnn7oHB9kXQ==}
 
@@ -5613,6 +5632,9 @@ packages:
 
   micromark-extension-gfm@3.0.0:
     resolution: {integrity: sha512-vsKArQsicm7t0z2GugkCKtZehqUm31oeGBV/KVSorWSy8ZlNAv7ytjFhvaryUiCUJYqs+NoE6AFhpQvBTM6Q4w==}
+
+  micromark-extension-math@3.1.0:
+    resolution: {integrity: sha512-lvEqd+fHjATVs+2v/8kg9i5Q0AP2k85H0WUOwpIVvUML8BapsMvh1XAogmQjOCsLpoKRCVQqEkQBB3NhVBcsOg==}
 
   micromark-factory-destination@2.0.1:
     resolution: {integrity: sha512-Xe6rDdJlkmbFRExpTOmRj9N3MaWmbAgdpSrBQvCFqhezUn4AHqJHbaEnfbVYYiexVSs//tqOdY/DxhjdCiJnIA==}
@@ -6279,6 +6301,9 @@ packages:
   remark-gfm@4.0.1:
     resolution: {integrity: sha512-1quofZ2RQ9EWdeN34S79+KExV1764+wCUGop5CPL1WGdD0ocPpu91lzPGbwWMECpEpd42kJGQwzRfyov9j4yNg==}
 
+  remark-math@6.0.0:
+    resolution: {integrity: sha512-MMqgnP74Igy+S3WwnhQ7kqGlEerTETXMvJhrUzDikVZ2/uogJCb+WHUg97hK9/jcfc0dkD73s3LN8zU49cTEtA==}
+
   remark-parse@11.0.0:
     resolution: {integrity: sha512-FCxlKLNGknS5ba/1lmpYijMUzX2esxW5xQqjWxw2eHFfS2MSdaHVINFmhjo+qN1WhZhNimq0dZATN9pH0IDrpA==}
 
@@ -6678,6 +6703,9 @@ packages:
   unist-util-position@5.0.0:
     resolution: {integrity: sha512-fucsC7HjXvkB5R3kTCO7kUjRdrS0BJt3M/FPxmHMBOm8JQi2BsHAHFsy27E0EolP8rp0NzXsJ+jNPyDWvOJZPA==}
 
+  unist-util-remove-position@5.0.0:
+    resolution: {integrity: sha512-Hp5Kh3wLxv0PHj9m2yZhhLt58KzPtEYKQQ4yxfYFEO7EvHwzyDYnduhHnY1mDxoqr7VUwVuHXk9RXKIiYS1N8Q==}
+
   unist-util-stringify-position@4.0.0:
     resolution: {integrity: sha512-0ASV06AAoKCDkS2+xw5RXJywruurpbC4JZSm7nr7MOt1ojAzvyyaO+UxZf18j8FCF6kmzCZKcAgN/yu2gm2XgQ==}
 
@@ -7056,7 +7084,7 @@ snapshots:
     dependencies:
       zod: 3.25.76
 
-  '@agent-native/actions@0.1.9(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)':
+  '@agent-native/actions@0.1.11(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)':
     dependencies:
       '@modelcontextprotocol/server': 2.4.0
       '@standard-schema/spec': 1.1.0
@@ -7067,16 +7095,16 @@ snapshots:
       vite: 8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1)
       zod: 4.6.7
 
-  '@agent-native/agentkit@0.240.2':
+  '@agent-native/agentkit@0.241.1':
     dependencies:
       '@ag-ui/core': 0.0.59
       '@noble/hashes': 2.4.0
 
-  '@agent-native/core@0.240.2(1b0893a547dc39744e58c8081a226111)':
+  '@agent-native/core@0.241.1(1b0893a547dc39744e58c8081a226111)':
     dependencies:
-      '@agent-native/actions': 0.1.9(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)
-      '@agent-native/agentkit': 0.240.2
-      '@agent-native/recap-cli': 0.5.120
+      '@agent-native/actions': 0.1.11(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)
+      '@agent-native/agentkit': 0.241.1
+      '@agent-native/recap-cli': 0.5.122
       '@anthropic-ai/sdk': 0.90.0(zod@4.6.7)
       '@babel/parser': 8.0.7
       '@better-auth/core': 1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.9.1)(better-call@1.4.0(zod@4.6.7))(jose@6.2.3)(kysely@0.29.3)(nanostores@1.4.0)
@@ -7225,14 +7253,14 @@ snapshots:
       - vitest
       - vue
 
-  '@agent-native/design-system@0.240.2':
+  '@agent-native/design-system@0.241.1':
     dependencies:
       '@radix-ui/colors': 3.0.0
       colorjs.io: 0.7.1
 
-  '@agent-native/otel@0.1.56(@agent-native/core@0.240.2(1b0893a547dc39744e58c8081a226111))':
+  '@agent-native/otel@0.1.58(@agent-native/core@0.241.1(1b0893a547dc39744e58c8081a226111))':
     dependencies:
-      '@agent-native/core': 0.240.2(1b0893a547dc39744e58c8081a226111)
+      '@agent-native/core': 0.241.1(1b0893a547dc39744e58c8081a226111)
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/context-async-hooks': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/exporter-metrics-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
@@ -7241,12 +7269,12 @@ snapshots:
       '@opentelemetry/sdk-metrics': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
 
-  '@agent-native/recap-cli@0.5.120': {}
+  '@agent-native/recap-cli@0.5.122': {}
 
-  '@agent-native/toolkit@0.240.2(ba2fc9273b16a9f6af8a4da227d6b0bc)':
+  '@agent-native/toolkit@0.241.1(ee9dd37c3e1e9fa5a874697cfed9e081)':
     dependencies:
-      '@agent-native/agentkit': 0.240.2
-      '@agent-native/design-system': 0.240.2
+      '@agent-native/agentkit': 0.241.1
+      '@agent-native/design-system': 0.241.1
       '@assistant-ui/react': 0.12.28(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(immer@11.1.11)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(use-sync-external-store@1.7.0(react@19.2.7))
       '@assistant-ui/store': 0.2.13(@assistant-ui/tap@0.5.16(@types/react@19.2.17)(react@19.2.7))(@types/react@19.2.17)(react@19.2.7)
       '@assistant-ui/tap': 0.5.16(@types/react@19.2.17)(react@19.2.7)
@@ -7269,6 +7297,7 @@ snapshots:
       '@radix-ui/react-dialog': 1.1.19(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@radix-ui/react-dropdown-menu': 2.1.20(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@radix-ui/react-hover-card': 1.1.19(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@radix-ui/react-icons': 1.3.2(react@19.2.7)
       '@radix-ui/react-label': 2.1.11(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@radix-ui/react-menubar': 1.1.20(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@radix-ui/react-navigation-menu': 1.2.18(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
@@ -7334,19 +7363,23 @@ snapshots:
       react-router: 8.1.0(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       recharts: 3.9.2(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react-is@19.2.7)(react@19.2.7)(redux@5.0.1)
       remark-gfm: 4.0.1
+      remark-math: 6.0.0
+      remark-parse: 11.0.0
       roughjs: 4.6.6
       shiki: 4.3.1
       sonner: 2.0.7(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       tailwind-merge: 3.6.0
       tiptap-markdown: 0.9.0(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))
       tw-animate-css: 1.4.0
+      unified: 11.0.5
       vaul: 1.1.2(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       vgpu: 0.5.0
       y-protocols: 1.0.7(yjs@13.6.33)
+      yaml: 2.9.1
       yjs: 13.6.33
       zod: 4.6.7
     optionalDependencies:
-      '@agent-native/core': 0.240.2(1b0893a547dc39744e58c8081a226111)
+      '@agent-native/core': 0.241.1(1b0893a547dc39744e58c8081a226111)
       '@xterm/addon-fit': 0.11.0
       '@xterm/addon-web-links': 0.12.0
       '@xterm/xterm': 6.0.0
@@ -9210,6 +9243,10 @@ snapshots:
       '@types/react': 19.2.17
       '@types/react-dom': 19.2.3(@types/react@19.2.17)
 
+  '@radix-ui/react-icons@1.3.2(react@19.2.7)':
+    dependencies:
+      react: 19.2.7
+
   '@radix-ui/react-id@1.1.2(@types/react@19.2.17)(react@19.2.7)':
     dependencies:
       '@radix-ui/react-use-layout-effect': 1.1.2(@types/react@19.2.17)(react@19.2.7)
@@ -10512,6 +10549,8 @@ snapshots:
       '@types/node': 24.13.3
     optional: true
 
+  '@types/katex@0.16.8': {}
+
   '@types/linkify-it@3.0.5': {}
 
   '@types/linkify-it@5.0.0': {}
@@ -11114,6 +11153,8 @@ snapshots:
     optional: true
 
   comma-separated-tokens@2.0.3: {}
+
+  commander@8.3.0: {}
 
   confbox@0.2.4: {}
 
@@ -12020,6 +12061,10 @@ snapshots:
       safe-buffer: 5.2.1
     optional: true
 
+  katex@0.16.47:
+    dependencies:
+      commander: 8.3.0
+
   kysely@0.29.3: {}
 
   launchdarkly-eventsource@2.2.0:
@@ -12337,6 +12382,18 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  mdast-util-math@3.0.0:
+    dependencies:
+      '@types/hast': 3.0.5
+      '@types/mdast': 4.0.4
+      devlop: 1.1.0
+      longest-streak: 3.1.0
+      mdast-util-from-markdown: 2.0.3
+      mdast-util-to-markdown: 2.1.2
+      unist-util-remove-position: 5.0.0
+    transitivePeerDependencies:
+      - supports-color
+
   mdast-util-mdx-expression@2.0.1:
     dependencies:
       '@types/estree-jsx': 1.0.5
@@ -12489,6 +12546,16 @@ snapshots:
       micromark-extension-gfm-tagfilter: 2.0.0
       micromark-extension-gfm-task-list-item: 2.1.0
       micromark-util-combine-extensions: 2.0.1
+      micromark-util-types: 2.0.2
+
+  micromark-extension-math@3.1.0:
+    dependencies:
+      '@types/katex': 0.16.8
+      devlop: 1.1.0
+      katex: 0.16.47
+      micromark-factory-space: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.2
 
   micromark-factory-destination@2.0.1:
@@ -13313,6 +13380,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  remark-math@6.0.0:
+    dependencies:
+      '@types/mdast': 4.0.4
+      mdast-util-math: 3.0.0
+      micromark-extension-math: 3.1.0
+      unified: 11.0.5
+    transitivePeerDependencies:
+      - supports-color
+
   remark-parse@11.0.0:
     dependencies:
       '@types/mdast': 4.0.4
@@ -13822,6 +13898,11 @@ snapshots:
   unist-util-position@5.0.0:
     dependencies:
       '@types/unist': 3.0.3
+
+  unist-util-remove-position@5.0.0:
+    dependencies:
+      '@types/unist': 3.0.3
+      unist-util-visit: 5.1.0
 
   unist-util-stringify-position@4.0.0:
     dependencies:
