@@ -18,10 +18,10 @@
     "agent-native:doctor": "agent-native doctor"
   },
   "dependencies": {
-    "@agent-native/agentkit": "0.242.0",
-    "@agent-native/core": "0.242.0",
-    "@agent-native/otel": "0.1.59",
-    "@agent-native/toolkit": "0.242.0",
+    "@agent-native/agentkit": "0.243.0",
+    "@agent-native/core": "0.243.0",
+    "@agent-native/otel": "0.1.60",
+    "@agent-native/toolkit": "0.243.0",
     "@ai-sdk/anthropic": "^3.0.71",
     "@ai-sdk/cohere": "^3.0.39",
     "@ai-sdk/google": "^3.0.152",
@@ -116,9 +116,9 @@
     "scaffold": {
       "template": "builder-code-starter",
       "frameworkSkills": "default",
-      "templateRef": "@agent-native/core@0.242.0",
+      "templateRef": "@agent-native/core@0.243.0",
       "templateSource": "bundled",
-      "coreVersion": "0.242.0",
+      "coreVersion": "0.243.0",
       "shape": "standalone"
     }
   }
