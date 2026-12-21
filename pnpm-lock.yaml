@@ -17,17 +17,17 @@ importers:
   .:
     dependencies:
       '@agent-native/agentkit':
-        specifier: 0.245.4
-        version: 0.245.4
+        specifier: 0.245.5
+        version: 0.245.5
       '@agent-native/core':
-        specifier: 0.245.4
-        version: 0.245.4(1b0893a547dc39744e58c8081a226111)
+        specifier: 0.245.5
+        version: 0.245.5(1b0893a547dc39744e58c8081a226111)
       '@agent-native/otel':
-        specifier: 0.1.66
-        version: 0.1.66(@agent-native/core@0.245.4(1b0893a547dc39744e58c8081a226111))
+        specifier: 0.1.67
+        version: 0.1.67(@agent-native/core@0.245.5(1b0893a547dc39744e58c8081a226111))
       '@agent-native/toolkit':
-        specifier: 0.245.4
-        version: 0.245.4(6573e3db48c33b024a80c906a63d8ca6)
+        specifier: 0.245.5
+        version: 0.245.5(6a0f7e7fd9fc434de13302c8b8ca7d56)
       '@ai-sdk/anthropic':
         specifier: ^3.0.71
         version: 3.0.114(zod@4.6.7)
@@ -284,8 +284,8 @@ packages:
   '@ag-ui/core@0.0.59':
     resolution: {integrity: sha512-hDgy4ipTqXieT8YG8Mr917Y+FD/f11VK1GefZ5CwTDCuNqS/oTwjJ5l/DZkicThgS8hQW/Y7wPylPBMBJ8BkUg==}
 
-  '@agent-native/actions@0.1.19':
-    resolution: {integrity: sha512-WmF3yM7DOGGpK8epVR28Bb6n7KQPwqBcggB9Hx9JOwRroCM2aQ/6IjKs36/e0aORTUU8/wk3abF98lCPiOe1Ig==}
+  '@agent-native/actions@0.1.20':
+    resolution: {integrity: sha512-AGsw8BE5vPc/h/0jSM15/7ualrzlsgCwkciLu4eG2d/utQr5GUJIYpx+1s1L47PALktIkUM41IlYtDDBJvG1VQ==}
     hasBin: true
     peerDependencies:
       '@tanstack/react-query': '>=5'
@@ -314,11 +314,11 @@ packages:
       zod:
         optional: true
 
-  '@agent-native/agentkit@0.245.4':
-    resolution: {integrity: sha512-EHlZCgT2QIUb9KhTwQkYlDb8h2Dq80fjs+RoQPfr5G5QrMjb3/240GJ+KS76pkKGRPWe4mlm6PWmOcZGFOFe6g==}
+  '@agent-native/agentkit@0.245.5':
+    resolution: {integrity: sha512-FwXBNr5O6/5qTg81dkU0H0UFXsRMpS9DegUN1THDdtVa00D+6EMCbRSgaVWMBHvrw8mmg07fuv4Z7y+1tk6IXg==}
 
-  '@agent-native/core@0.245.4':
-    resolution: {integrity: sha512-kN1xX+lQxtOZPzYem/5GY6d2tRLsurLblnxywYdsaemHSh/glyvnOu+r1/xciuCV8MNoOebO/t+V77vrnLWAMA==}
+  '@agent-native/core@0.245.5':
+    resolution: {integrity: sha512-wBxSQr3BMe2DMnMW1ql+goM6usbsAAAfqWkCtqyaT0H4VEyvmoHyM4mkdRdzPidA5s3OBFhgrsIXPz2Ma9JmhQ==}
     engines: {node: '>=22.22.0'}
     hasBin: true
     peerDependencies:
@@ -452,16 +452,16 @@ packages:
       xlsx:
         optional: true
 
-  '@agent-native/design-system@0.245.4':
-    resolution: {integrity: sha512-lfiNduUQVtRs8aERZQmH4l7eHE8zY7tujzUCVbbNH2uY5y4sD9qVtkiRKDWARS3c1i3uWrJDCU2KFZpQ/OOa3w==}
+  '@agent-native/design-system@0.245.5':
+    resolution: {integrity: sha512-CvDR7TAUe75w9JZ6MmcXe8H7ADTcDxtauViVzPkkf4HIwtqpk0ay/fspdrocYGEnb+AT8WEFgvDQZ3+uyDow7A==}
 
-  '@agent-native/otel@0.1.66':
-    resolution: {integrity: sha512-BV5HVkl5wRdNG6N1eIuzxI2IW8QqB9MKzfto1OvyoIq3C/qPHiXVsE9q30nZOkgu5q8uW4kpZ7n2aTDEWY9ExQ==}
+  '@agent-native/otel@0.1.67':
+    resolution: {integrity: sha512-Qyuk3PTs4Ri/51Yv5x4M0QHEkPJRyjl3YvfT+udPXUrbyPYKDOt3U209i3ihYuyuYUztzOWtWtMHGV3wU/u3fw==}
     peerDependencies:
-      '@agent-native/core': '>=0.245.4-0'
+      '@agent-native/core': '>=0.245.5-0'
 
-  '@agent-native/recap-cli@0.5.130':
-    resolution: {integrity: sha512-0ugG/x8NPVuX8Gd7iTHk1jkiadciTTcRi07bd3jzdZdhfxqhMg1aVFL/IKE30DGXdPx/bc96q2ZhPfNgket6dw==}
+  '@agent-native/recap-cli@0.5.131':
+    resolution: {integrity: sha512-xAA8L4xyKNyGxiMFbmw6OwOtwMuSNaEYFXaN6ff8OQya31G8pJIDY56R/vBE5H+sRSk2FgPDH0oAFCoG+LjM4w==}
     engines: {node: '>=22.22.0'}
     hasBin: true
     peerDependencies:
@@ -470,10 +470,10 @@ packages:
       playwright:
         optional: true
 
-  '@agent-native/toolkit@0.245.4':
-    resolution: {integrity: sha512-zaZ8Mr4Wv+NBDRW/kxmPkLqnafmJiRRxhgjaXJLmH4FDTzUNk9igFpE3jv6YVrZklve4SuOBzops+O0cyyZj4A==}
+  '@agent-native/toolkit@0.245.5':
+    resolution: {integrity: sha512-qoLJwSu4fvATDYyfs1K6CF6ppgjJAWLewWFqFQqJK5fBIDdTegfId0yoQwS8JoyxCd2v7LWr7wtmOPLZd5V4RA==}
     peerDependencies:
-      '@agent-native/core': '>=0.245.4-0'
+      '@agent-native/core': '>=0.245.5-0'
       '@excalidraw/excalidraw': '>=0.18'
       '@excalidraw/mermaid-to-excalidraw': '>=2'
       '@tanstack/react-query': ^5.99.2
@@ -7091,7 +7091,7 @@ snapshots:
     dependencies:
       zod: 3.25.76
 
-  '@agent-native/actions@0.1.19(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)':
+  '@agent-native/actions@0.1.20(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)':
     dependencies:
       '@modelcontextprotocol/server': 2.4.0
       '@standard-schema/spec': 1.1.0
@@ -7102,16 +7102,16 @@ snapshots:
       vite: 8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1)
       zod: 4.6.7
 
-  '@agent-native/agentkit@0.245.4':
+  '@agent-native/agentkit@0.245.5':
     dependencies:
       '@ag-ui/core': 0.0.59
       '@noble/hashes': 2.4.0
 
-  '@agent-native/core@0.245.4(1b0893a547dc39744e58c8081a226111)':
+  '@agent-native/core@0.245.5(1b0893a547dc39744e58c8081a226111)':
     dependencies:
-      '@agent-native/actions': 0.1.19(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)
-      '@agent-native/agentkit': 0.245.4
-      '@agent-native/recap-cli': 0.5.130
+      '@agent-native/actions': 0.1.20(@tanstack/react-query@5.101.2(react@19.2.7))(react@19.2.7)(vite@8.3.8(@types/node@24.13.3)(esbuild@0.25.12)(jiti@2.7.0)(tsx@4.23.0)(yaml@2.9.1))(zod@4.6.7)
+      '@agent-native/agentkit': 0.245.5
+      '@agent-native/recap-cli': 0.5.131
       '@anthropic-ai/sdk': 0.90.0(zod@4.6.7)
       '@babel/parser': 8.0.7
       '@better-auth/core': 1.7.6(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.2)(@opentelemetry/api@1.9.1)(better-call@1.4.0(zod@4.6.7))(jose@6.2.3)(kysely@0.29.3)(nanostores@1.4.0)
@@ -7260,14 +7260,14 @@ snapshots:
       - vitest
       - vue
 
-  '@agent-native/design-system@0.245.4':
+  '@agent-native/design-system@0.245.5':
     dependencies:
       '@radix-ui/colors': 3.0.0
       colorjs.io: 0.7.1
 
-  '@agent-native/otel@0.1.66(@agent-native/core@0.245.4(1b0893a547dc39744e58c8081a226111))':
+  '@agent-native/otel@0.1.67(@agent-native/core@0.245.5(1b0893a547dc39744e58c8081a226111))':
     dependencies:
-      '@agent-native/core': 0.245.4(1b0893a547dc39744e58c8081a226111)
+      '@agent-native/core': 0.245.5(1b0893a547dc39744e58c8081a226111)
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/context-async-hooks': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/exporter-metrics-otlp-proto': 0.222.0(@opentelemetry/api@1.9.1)
@@ -7276,12 +7276,12 @@ snapshots:
       '@opentelemetry/sdk-metrics': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
 
-  '@agent-native/recap-cli@0.5.130': {}
+  '@agent-native/recap-cli@0.5.131': {}
 
-  '@agent-native/toolkit@0.245.4(6573e3db48c33b024a80c906a63d8ca6)':
+  '@agent-native/toolkit@0.245.5(6a0f7e7fd9fc434de13302c8b8ca7d56)':
     dependencies:
-      '@agent-native/agentkit': 0.245.4
-      '@agent-native/design-system': 0.245.4
+      '@agent-native/agentkit': 0.245.5
+      '@agent-native/design-system': 0.245.5
       '@assistant-ui/react': 0.12.28(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(immer@11.1.11)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(use-sync-external-store@1.7.0(react@19.2.7))
       '@assistant-ui/store': 0.2.13(@assistant-ui/tap@0.5.16(@types/react@19.2.17)(react@19.2.7))(@types/react@19.2.17)(react@19.2.7)
       '@assistant-ui/tap': 0.5.16(@types/react@19.2.17)(react@19.2.7)
@@ -7386,7 +7386,7 @@ snapshots:
       yjs: 13.6.33
       zod: 4.6.7
     optionalDependencies:
-      '@agent-native/core': 0.245.4(1b0893a547dc39744e58c8081a226111)
+      '@agent-native/core': 0.245.5(1b0893a547dc39744e58c8081a226111)
       '@xterm/addon-fit': 0.11.0
       '@xterm/addon-web-links': 0.12.0
       '@xterm/xterm': 6.0.0
