@@ -18,6 +18,7 @@ on:
 permissions:
   actions: write
   contents: write
+  id-token: write
   pull-requests: write
 
 concurrency:
@@ -72,10 +73,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ github.sha }}
-          SNAPSHOT_API_URL: https://api.builder.io/projects/bffe4b2ed2f34eafaf69/snapshots
-          GOLDEN_TEMPLATE_ID: agent-native-starter
-          BUILDER_PROJECT_API_KEY: ${{ secrets.BUILDER_PROJECT_API_KEY }}
-          BUILDER_SUPERUSER_TOKEN: ${{ secrets.BUILDER_SUPERUSER_TOKEN }}
+          SNAPSHOT_API_URL: https://api.builder.io/projects/bffe4b2ed2f34eafaf69/snapshots/golden
         run: |
           set -euo pipefail
           git config user.name "builder-bot"
@@ -153,18 +151,10 @@ jobs:
 
           # Requested inline rather than by dispatching a workflow on main: main
           # ships in every clone, so it must carry no workflow files at all.
-          if [ -z "${BUILDER_PROJECT_API_KEY:-}" ]; then
-            echo "::error::Required repository secret BUILDER_PROJECT_API_KEY is not configured."
-            exit 1
-          fi
-          if [ -z "${BUILDER_SUPERUSER_TOKEN:-}" ]; then
-            echo "::error::Required repository secret BUILDER_SUPERUSER_TOKEN is not configured."
-            exit 1
-          fi
-
-          api_key_encoded=$(jq -rn --arg value "$BUILDER_PROJECT_API_KEY" '$value | @uri')
-          template_id_encoded=$(jq -rn --arg value "$GOLDEN_TEMPLATE_ID" '$value | @uri')
-          request_url="${SNAPSHOT_API_URL}?apiKey=${api_key_encoded}&goldenTemplateId=${template_id_encoded}"
+          oidc_token=$(curl --silent --show-error --fail \
+            --header "Authorization: Bearer ${ACTIONS_ID_TOKEN_REQUEST_TOKEN}" \
+            "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=builder-golden-snapshot" \
+            | jq -er '.value')
           request_body=$(jq -cn --arg sourceCommitSha "$pushed_main_sha" '{sourceCommitSha: $sourceCommitSha}')
 
           # Not --fail-with-body: under `response=$(...)` + `set -e` the body is
@@ -174,16 +164,13 @@ jobs:
           status=$(curl --silent --show-error \
             --output "$response_file" --write-out '%{http_code}' \
             --request POST \
-            --header "Authorization: Bearer ${BUILDER_SUPERUSER_TOKEN}" \
+            --header "Authorization: Bearer ${oidc_token}" \
             --header "Content-Type: application/json" \
             --data "$request_body" \
-            "$request_url")
+            "$SNAPSHOT_API_URL")
           response=$(cat "$response_file")
           if [[ ! "$status" =~ ^2 ]]; then
             echo "::error::Golden Snapshot request returned HTTP $status: $(head -c 2000 <<<"$response")"
-            if [ "$status" = "403" ]; then
-              echo "::error::A 403 usually means BUILDER_SUPERUSER_TOKEN was revoked or is not a Builder superuser PAT. Use a dedicated token, not one named 'Builder Code CLI': the CLI revokes those on every login."
-            fi
             exit 1
           fi
 
