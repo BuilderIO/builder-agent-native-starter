@@ -31,6 +31,7 @@ const messages = {
   composerSources: {
     reference: "الإشارة إلى محادثة…",
     group: "المحادثات",
+    people: "الأشخاص",
     authentication: "سجّل الدخول لإضافة مرجع.",
     invalid: "اختر مرجعًا صالحًا قبل الإرسال.",
     unavailable: "لم يعد المرجع المحدد متاحًا. أزله أو اختره مرة أخرى.",

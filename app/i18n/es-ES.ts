@@ -34,6 +34,7 @@ const messages = {
   composerSources: {
     reference: "Referenciar una conversación…",
     group: "Conversaciones",
+    people: "Personas",
     authentication: "Inicia sesión para añadir una referencia.",
     invalid: "Elige una referencia válida antes de enviar.",
     unavailable:
