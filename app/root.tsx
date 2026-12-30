@@ -18,6 +18,7 @@ import { APP_NAME, APP_TITLE } from "@/lib/app-config";
 import { TAB_ID } from "@/lib/tab-id";
 
 import stylesheet from "./global.css?url";
+import paletteStylesheet from "./tokens/palette.css?url";
 import tokensStylesheet from "./tokens/tokens.css?url";
 
 configureTracking({
@@ -29,6 +30,7 @@ configureTracking({
 
 export const links: LinksFunction = () => [
   { rel: "stylesheet", href: stylesheet },
+  { rel: "stylesheet", href: paletteStylesheet },
   { rel: "stylesheet", href: tokensStylesheet },
 ];
 
@@ -36,7 +38,7 @@ const THEME_INIT_SCRIPT = getThemeInitScript();
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-palette="app" suppressHydrationWarning>
       <head>
         <meta charSet="utf-8" />
         <meta
