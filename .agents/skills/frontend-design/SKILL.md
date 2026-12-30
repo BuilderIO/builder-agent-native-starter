@@ -25,6 +25,14 @@ they came to do, and what they should see or do next. Pick a visual direction
 that fits the product's brand and domain. For routine changes, inspect and
 follow the existing components, type, color tokens, and spacing.
 
+Settle who decides the look before choosing anything. The user's explicit
+constraints come first. Next come the app's existing brand, design system and
+tokens, or a supplied brand guide, Figma file or screenshot. Read a screenshot
+as a layout spec, not a mood board. When a design-style tool is offered, its
+preset comes next, in place of a palette you invent. Only with none of these do
+you choose the direction yourself, using `references/visual-direction.md`. A
+supplied value wins even when a fallback rule there would ban it.
+
 If a screen has two unrelated primary jobs, split the workflows or states.
 Do not solve an unclear structure by adding more cards, tabs, controls, or
 explanatory copy.
@@ -51,27 +59,34 @@ or dialog for a small edit, a focused flow for multi-step work.
 
 ## Use the app's design system
 
-This starter ships **no brand system** — the neutral, 0%-saturation tokens in
-`app/global.css` are a placeholder, not a design to preserve. Every app must
-look impressive on first load even when the build prompt gives no design
-direction: commit to one deliberate visual world, set a product-fitting accent
-family in the light and dark tokens, and establish a clear type hierarchy,
-spacing rhythm, and one signature detail. Do not ship the gray placeholder and
-do not average toward generic SaaS. If an app already has a real brand, preserve
-it. Keep shared behavior and semantic token names consistent; palette, density,
-composition, type contrast, and shape language are yours to define. Prefer
-semantic color tokens over raw palette colors, and avoid generic gradients,
-glass effects, decorative blobs, and hero sections without a product purpose.
+This starter ships **no brand system**: the gray, 0%-saturation tokens in
+`app/global.css` and the Inter font are placeholders, not a design to preserve.
+Every app must look impressive on first load, even when the build prompt gives
+no design direction. Follow the order above: a real brand, design system, Figma
+file or reference wins. Otherwise, when the `ChooseDesignStyle` tool is
+offered, call it once on the first substantial UI pass, while `DESIGN.md` is
+still empty, and apply the preset it returns (palette, fonts, radius, card
+shadow) instead of inventing one; its composition, imagery and guide notes
+apply too. Without the tool, choose the direction from
+`references/visual-direction.md` and replace the generated-UI defaults (Inter
+or system fonts, stock indigo or violet, all-gray surfaces). Either way, give
+the light and dark tokens the same accent family, establish a clear type
+hierarchy, spacing rhythm and one signature detail, check the contrast pairs in
+`references/visual-direction.md`, and record the result in `DESIGN.md`. Keep
+semantic token names consistent; prefer semantic color tokens over raw palette
+colors, and avoid generic gradients, glass effects, decorative blobs, and hero
+sections without a product purpose.
 
 In this starter the Base UI parts win over the shadcn adapter: build every
 screen from `@/components/ui/base-ui` (Button, Input, Select, Dialog, Menu,
 Tabs, Card, Text, Heading, and the rest of that file), and use the shadcn
 adapter only for a control with no part. Choose a part's `variant`, `color` and
-`size` props instead of hand-written classes. Set the brand color, type,
-spacing, radius and shadow by adding the toolkit's token (`--brand-9`,
-`--font-family-sans`, `--space-3`, `--theme-radius`, `--shadow-2`) to
-`app/tokens/tokens.css`, and reference tokens (`var(--space-3)`) rather than
-raw hex or pixel values, so the Design properties panel can find them by name.
+`size` props instead of hand-written classes. Set the palette and radius once,
+in `app/global.css`: the starter generates the parts' tokens from it
+(`app/tokens/palette.css`). Apply fonts and other part tokens as
+`references/starter-tokens.md` shows, and reference tokens (`var(--space-3)`)
+rather than raw hex or pixel values, so the Design properties panel can find
+them by name.
 
 Use the app's local UI adapter for standard controls. In an Agent-Native app,
 check the configured design system and toolkit provider before changing how
